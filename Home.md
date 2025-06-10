@@ -14,7 +14,7 @@
 
 ## 版本Wiki导航
 - [v1.0.0 版本说明（中文）](README_v1.0.0.md)
-- [v1.0.1 详细Wiki（中英文）](WIKI.md)
+- [v1.0.1 详细Wiki（中英文）](v1.0.1.md)
 
 ---
 
@@ -34,6 +34,6 @@ This project is a Python-based graphical chatroom supporting multi-user registra
 
 ## Versioned Wiki Navigation
 - [v1.0.0 Documentation (Chinese)](README_v1.0.0.md)
-- [v1.0.1 Full Wiki (Chinese & English)](WIKI.md)
+- [v1.0.1 Full Wiki (Chinese & English)](v1.0.1.md)
 
 ---
