@@ -12,10 +12,6 @@
 - AI_Bot智能聊天机器人，支持自然语言对话
 - 现代美观的Tkinter图形界面
 
-## 版本Wiki导航
-- [v1.0.0 版本说明（中文）](README_v1.0.0.md)
-- [v1.0.1 详细Wiki（中英文）](v1.0.1.md)
-
 ---
 
 # Chatroom Wiki Home (English)
@@ -31,9 +27,5 @@ This project is a Python-based graphical chatroom supporting multi-user registra
 - Local persistent chat history, support for message history
 - AI_Bot intelligent chat bot, supports natural language conversation
 - Modern Tkinter GUI
-
-## Versioned Wiki Navigation
-- [v1.0.0 Documentation (Chinese)](README_v1.0.0.md)
-- [v1.0.1 Full Wiki (Chinese & English)](v1.0.1.md)
 
 ---
